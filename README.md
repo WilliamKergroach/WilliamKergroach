@@ -1,15 +1,46 @@
-# À propos de moi
+# William Kergroach
 
-Je suis un écrivain et essayiste passionné par l'étude des combattants antimondialistes et de la dissidence intellectuelle. Mon travail se concentre sur l'apport intellectuel de ces voix courageuses qui s'opposent au système oligarchique, remettent en question le politiquement correct et critiquent les narratifs imposés par les puissances dominantes après la Seconde Guerre mondiale.
+**Author | Former Globetrotter | ESJ Paris Graduate**
 
-## Publications
+Dissecting power systems and the ruins of the contemporary world through fiction.
 
-Vous pouvez trouver mes publications sur ma page auteur Amazon : [https://www.amazon.fr/stores/author/B07BR6V6D9](https://www.amazon.fr/stores/author/B07BR6V6D9)
+---
 
-## Qu'est-ce que la dissidence ?
+## 📚 Three Collections
 
-La dissidence se définit par une opposition aux systèmes établis et aux normes politiques et sociales dominantes. Elle inclut les travaux des intellectuels dissidents qui remettent en question le politiquement correct et les récits imposés par les pouvoirs mis en place après la Seconde Guerre mondiale. Les dissidents cherchent à exposer les vérités cachées et à offrir des perspectives alternatives souvent ignorées ou réprimées.
+### 🎮 Sovereign Streets
+The "NPC novelist" gives a voice to the fictional universes of Pop Culture. A noir sociology that elevates the routines of the invisible into contemporary mythology.
 
-## Contact
+### 🛣️ New Sulk Road
+A road novel set in a post-apocalyptic world (2126). Through Liang, a Triad courier, high technology survives in mud and coal.
 
-Pour me contacter, veuillez envoyer un courriel à [worldnewsdigest@protonmail.com](mailto:worldnewsdigest@protonmail.com)
+### 🕵️ Geopolitical Shadows
+Empathetic fiction on intelligence, terrorism, and circles of power. Understanding, without judging. Documenting, without revealing.
+
+---
+
+## 🌐 Links
+
+- **Official Website:** [williamkergroach55.blogspot.com](https://williamkergroach55.blogspot.com/)
+- **LinkedIn:** [william-kergroach](https://www.linkedin.com/in/william-kergroach-43b124348/)
+- **X (Twitter):** [@WilliamKer89720](https://x.com/WilliamKer89720)
+- **Instagram:** [@williamkergroach](https://www.instagram.com/williamkergroach/)
+- **TikTok:** [@kergroach](https://www.tiktok.com/@kergroach)
+
+---
+
+## 📖 Where to Find My Books
+
+- Draft2Digital
+- Lulu
+
+---
+
+*"Understand, without judging. Document, without revealing."*
+— Signature of the Geopolitical Shadows collection
+
+---
+
+## 📧 Contact
+
+worldnewsdigest@protonmail.com
