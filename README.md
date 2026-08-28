@@ -11,11 +11,6 @@ Dissecting power systems and the ruins of the contemporary world through fiction
 ### 🎮 Sovereign Streets
 The "NPC novelist" gives a voice to the fictional universes of Pop Culture. A noir sociology that elevates the routines of the invisible into contemporary mythology.
 
-### 🛣️ New Sulk Road
-A road novel set in a post-apocalyptic world (2126). Through Liang, a Triad courier, high technology survives in mud and coal.
-
-### 🕵️ Geopolitical Shadows
-Empathetic fiction on intelligence, terrorism, and circles of power. Understanding, without judging. Documenting, without revealing.
 
 ---
 
